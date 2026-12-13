@@ -27,7 +27,7 @@ const me = {
   nameLines: ['Omira Nimsath', 'Kularatne'],
   role: 'Computer Science undergraduate',
   status: 'Open to internships from January 2027',
-  focus: ['Focused on DevOps and cloud: pipelines, containers', 'and infrastructure as code.'],
+  focus: ['I build web applications and backend services,', 'and the pipelines and infrastructure behind them.'],
   site: 'https://omiranimsath.com',
   siteLabel: 'omiranimsath.com',
   linkedin: 'https://www.linkedin.com/in/omira-nimsath-a829aa226/',
@@ -35,37 +35,44 @@ const me = {
 };
 
 const intro = [
-  "I'm a Computer Science undergraduate at SLIIT, focused on DevOps and cloud. I enjoy the work that gets software into production and keeps it running: build pipelines, automated tests, containers and cloud infrastructure, along with the backend services behind them.",
-  "I'm looking for a six-month DevOps internship from January 2027.",
+  "I'm a Computer Science undergraduate at SLIIT. I build web applications and backend services, and set up the CI/CD pipelines, containers and cloud infrastructure that deploy them.",
+  "I'm looking for a six-month internship from January 2027.",
 ];
 
-// Shown in green wherever they appear, so the DevOps side is easy to spot.
-const devops = new Set(['Azure', 'Microsoft Azure', 'Terraform', 'Docker', 'GitHub Actions', 'Git']);
+// Cloud and pipeline tools, shown in green wherever they appear.
+const devops = new Set(['AWS', 'Azure', 'Microsoft Azure', 'Terraform', 'Docker', 'GitHub Actions', 'Git']);
 
+// Wide cards come first; the rest sit in pairs below them.
 const projects = [
   {
-    id: 'swiftcare', title: 'SwiftCare', kind: 'CI/CD and cloud', featured: true,
-    repo: 'https://github.com/swiftcare-org/swiftcare', demo: 'https://youtu.be/Y_9z7qljTBo',
-    text: 'A clinic system that takes patients from check-in to prescription, built as microservices on Microsoft Azure. I set up the CI/CD pipeline and cloud infrastructure, and built the patient queue and its automated tests.',
-    tags: ['Azure', 'Terraform', 'Docker', 'GitHub Actions', '.NET', 'Kafka'],
+    id: 'lootdrop', title: 'LootDrop', kind: 'Solo project', featured: true,
+    repo: 'https://github.com/OmiraNimsath/LootDrop', demo: 'https://youtu.be/qIZJuu0RDzU',
+    text: "A price tracker that alerts you by email or Discord when a Steam game goes on sale, and announces Epic's weekly free games. I built it on my own, from the Spring Boot and React app to the AWS infrastructure and its release pipeline.",
+    tags: ['Spring Boot', 'React', 'AWS', 'Terraform', 'GitHub Actions'],
   },
   {
-    id: 'urbanfresh', title: 'UrbanFresh', kind: 'Deployment and full-stack',
-    repo: 'https://github.com/IT24103439/UrbanFresh', demo: 'https://youtu.be/JhrPOy0W5UM',
-    text: 'Grocery ordering and inventory with online payments. I set up its automated deployment to Azure, and built sign-in, ordering, payments and stock tracking.',
-    tags: ['Azure', 'GitHub Actions', 'Spring Boot', 'React', 'MySQL'],
+    id: 'swiftcare', title: 'SwiftCare', kind: 'Microservices', featured: true,
+    repo: 'https://github.com/swiftcare-org/swiftcare', demo: 'https://youtu.be/Y_9z7qljTBo',
+    text: 'A clinic system that takes patients from check-in to prescription, built as microservices on Microsoft Azure. I built the patient queue and its automated tests, and set up the CI/CD pipeline and cloud infrastructure.',
+    tags: ['.NET', 'Kafka', 'Azure', 'Terraform', 'Docker', 'GitHub Actions'],
+  },
+  {
+    id: 'urbanfresh', title: 'UrbanFresh', kind: 'Full-stack',
+    repo: 'https://github.com/urbanfresh-org/UrbanFresh', demo: 'https://youtu.be/JhrPOy0W5UM',
+    text: 'Grocery ordering and inventory with online payments. I built sign-in, ordering, payments and stock tracking, and set up its automated deployment to Azure.',
+    tags: ['Spring Boot', 'React', 'MySQL', 'Azure', 'GitHub Actions'],
   },
   {
     id: 'cloudbox', title: 'CloudBox', kind: 'Distributed systems',
-    repo: 'https://github.com/OmiraNimsath/CloudBox',
+    repo: 'https://github.com/Cloud-Box-org/CloudBox',
     text: 'Distributed file storage that keeps working when servers fail. I built the failure detection and the self-healing that restores files when a server comes back.',
     tags: ['Java', 'Spring Boot', 'ZooKeeper', 'React'],
   },
   {
-    id: 'readora', title: 'Readora', kind: 'Deployment and full-stack',
-    repo: 'https://github.com/IT24103439/Readora',
-    text: 'An online bookstore with a role-based admin portal. I deployed it to Azure, and built sign-in and user roles, the admin tools and the sales dashboard.',
-    tags: ['Azure', 'Spring Boot', 'React', 'TypeScript', 'MySQL'],
+    id: 'readora', title: 'Readora', kind: 'Full-stack',
+    repo: 'https://github.com/readora-dev/Readora',
+    text: 'An online bookstore with a role-based admin portal. I built sign-in and user roles, the admin tools and the sales dashboard, and deployed it to Azure.',
+    tags: ['Spring Boot', 'React', 'TypeScript', 'MySQL', 'Azure'],
   },
   {
     id: 'factory-reset', title: 'Factory Reset', kind: 'Game AI',
@@ -76,9 +83,9 @@ const projects = [
 ];
 
 const toolkit = [
-  { label: 'Cloud & DevOps', items: ['Microsoft Azure', 'Docker', 'GitHub Actions', 'Terraform', 'Git'] },
-  { label: 'Languages', items: ['C#', 'Java', 'TypeScript', 'SQL', 'Python'] },
-  { label: 'Frameworks & data', items: ['.NET', 'Spring Boot', 'React', 'Node.js', 'MySQL'] },
+  { label: 'Languages', items: ['Java', 'TypeScript', 'C#', 'SQL', 'Python'] },
+  { label: 'Frameworks & data', items: ['Spring Boot', 'React', '.NET', 'Node.js', 'MySQL'] },
+  { label: 'Cloud & DevOps', items: ['AWS', 'Microsoft Azure', 'Docker', 'GitHub Actions', 'Terraform', 'Git'] },
 ];
 
 const education = [
@@ -264,7 +271,7 @@ function hero() {
 
   return {
     name: 'hero', w: W, h: H,
-    alt: `${me.name}. ${me.role}, focused on DevOps and cloud. ${me.status}.`,
+    alt: `${me.name}. ${me.role}. ${me.focus.join(' ')} ${me.status}.`,
     css: `
 .hub { transform-box: fill-box; transform-origin: center; animation: pop .8s .9s cubic-bezier(.3,1.4,.5,1) both; }
 @keyframes pop { from { opacity: 0; transform: scale(.8); } }
@@ -592,7 +599,6 @@ function picture(name, alt, width) {
 function readme(c) {
   const a = (href, inner) => `<a href="${href}">${inner}</a>`;
   const card = (p, width) => a(p.repo, picture(c[`project-${p.id}`].name, c[`project-${p.id}`].alt, width));
-  const [featured, ...rest] = projects;
   const pairs = [];
   for (let i = 0; i < rest.length; i += 2) pairs.push(rest.slice(i, i + 2));
   const demos = projects.filter((p) => p.demo).map((p) => a(p.demo, p.title)).join(' · ');
@@ -611,7 +617,7 @@ ${intro.join('\n\n')}
 
 <p>${img('heading-work')}</p>
 
-<p>${card(featured, '100%')}</p>
+${featured.map((p) => `<p>${card(p, '100%')}</p>`).join('\n\n')}
 
 ${pairs.map((pair) => `<p>${pair.map((p) => card(p, '49.9%')).join('')}</p>`).join('\n\n')}
 
@@ -629,6 +635,9 @@ ${pairs.map((pair) => `<p>${pair.map((p) => card(p, '49.9%')).join('')}</p>`).jo
 `;
 }
 
+const featured = projects.filter((p) => p.featured);
+const rest = projects.filter((p) => !p.featured);
+
 const shots = {};
 for (const p of projects) shots[p.id] = await screenshot(p.id, p.featured ? 1050 : 790);
 
@@ -638,8 +647,8 @@ const comps = [
   button('link-linkedin', 'LinkedIn', false),
   button('link-email', 'Email', false),
   heading('heading-work', '01', 'Selected work', 0),
-  // After the wide card, cards alternate left, right, left, right.
-  ...projects.map((p, i) => projectCard(p, i + 1, shots[p.id], p.featured ? null : ['left', 'right'][(i - 1) % 2])),
+  // After the wide cards, cards alternate left, right, left, right.
+  ...projects.map((p, i) => projectCard(p, i + 1, shots[p.id], p.featured ? null : ['left', 'right'][rest.indexOf(p) % 2])),
   heading('heading-toolkit', '02', 'Toolkit', 1.2),
   toolkitPanel(),
   heading('heading-education', '03', 'Education', 2.4),
