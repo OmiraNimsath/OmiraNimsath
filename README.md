@@ -26,7 +26,7 @@ I'm looking for a six-month internship from January 2027.
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heading-toolkit-light.svg"><img src="assets/heading-toolkit-light.svg" alt="Toolkit" width="100%"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.svg"><img src="assets/toolkit-light.svg" alt="Cloud &amp; DevOps: Microsoft Azure, Docker, GitHub Actions, Terraform, Git. Languages: C#, Java, TypeScript, SQL, Python. Frameworks &amp; data: .NET, Spring Boot, React, Node.js, MySQL." width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.svg"><img src="assets/toolkit-light.svg" alt="Languages: Java, TypeScript, C#, SQL, Python. Frameworks &amp; data: Spring Boot, React, .NET, Node.js, MySQL. Cloud &amp; DevOps: AWS, Microsoft Azure, Docker, GitHub Actions, Terraform, Git." width="100%"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-education-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/heading-education-light.svg"><img src="assets/heading-education-light.svg" alt="Education" width="100%"></picture></p>
 

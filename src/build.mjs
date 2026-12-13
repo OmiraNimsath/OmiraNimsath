@@ -83,9 +83,9 @@ const projects = [
 ];
 
 const toolkit = [
-  { label: 'Cloud & DevOps', items: ['Microsoft Azure', 'Docker', 'GitHub Actions', 'Terraform', 'Git'] },
-  { label: 'Languages', items: ['C#', 'Java', 'TypeScript', 'SQL', 'Python'] },
-  { label: 'Frameworks & data', items: ['.NET', 'Spring Boot', 'React', 'Node.js', 'MySQL'] },
+  { label: 'Languages', items: ['Java', 'TypeScript', 'C#', 'SQL', 'Python'] },
+  { label: 'Frameworks & data', items: ['Spring Boot', 'React', '.NET', 'Node.js', 'MySQL'] },
+  { label: 'Cloud & DevOps', items: ['AWS', 'Microsoft Azure', 'Docker', 'GitHub Actions', 'Terraform', 'Git'] },
 ];
 
 const education = [
