@@ -27,7 +27,7 @@ const me = {
   nameLines: ['Omira Nimsath', 'Kularatne'],
   role: 'Computer Science undergraduate',
   status: 'Open to internships from January 2027',
-  focus: ['Focused on DevOps and cloud: pipelines, containers', 'and infrastructure as code.'],
+  focus: ['I build web applications and backend services,', 'and the pipelines and infrastructure behind them.'],
   site: 'https://omiranimsath.com',
   siteLabel: 'omiranimsath.com',
   linkedin: 'https://www.linkedin.com/in/omira-nimsath-a829aa226/',
@@ -35,8 +35,8 @@ const me = {
 };
 
 const intro = [
-  "I'm a Computer Science undergraduate at SLIIT, focused on DevOps and cloud. I enjoy the work that gets software into production and keeps it running: build pipelines, automated tests, containers and cloud infrastructure, along with the backend services behind them.",
-  "I'm looking for a six-month DevOps internship from January 2027.",
+  "I'm a Computer Science undergraduate at SLIIT. I build web applications and backend services, and set up the CI/CD pipelines, containers and cloud infrastructure that deploy them.",
+  "I'm looking for a six-month internship from January 2027.",
 ];
 
 // Shown in green wherever they appear, so the DevOps side is easy to spot.
@@ -264,7 +264,7 @@ function hero() {
 
   return {
     name: 'hero', w: W, h: H,
-    alt: `${me.name}. ${me.role}, focused on DevOps and cloud. ${me.status}.`,
+    alt: `${me.name}. ${me.role}. ${me.focus.join(' ')} ${me.status}.`,
     css: `
 .hub { transform-box: fill-box; transform-origin: center; animation: pop .8s .9s cubic-bezier(.3,1.4,.5,1) both; }
 @keyframes pop { from { opacity: 0; transform: scale(.8); } }
