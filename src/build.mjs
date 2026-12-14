@@ -53,7 +53,7 @@ const projects = [
   {
     id: 'swiftcare', title: 'SwiftCare', kind: 'Microservices', featured: true,
     repo: 'https://github.com/swiftcare-org/swiftcare', demo: 'https://youtu.be/Y_9z7qljTBo',
-    text: 'A clinic system that takes patients from check-in to prescription, built as microservices on Microsoft Azure. I built the patient queue and its automated tests, and set up the CI/CD pipeline and cloud infrastructure.',
+    text: 'A clinic system that takes patients from check-in to prescription, built as microservices on Microsoft Azure. I built the patient queue and its automated tests, and set up its CI pipeline, first cloud deployment and Azure infrastructure in Terraform.',
     tags: ['.NET', 'Kafka', 'Azure', 'Terraform', 'Docker', 'GitHub Actions'],
   },
   {
