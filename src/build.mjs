@@ -26,7 +26,7 @@ const me = {
   name: 'Omira Nimsath Kularatne',
   nameLines: ['Omira Nimsath', 'Kularatne'],
   role: 'Computer Science undergraduate',
-  status: 'Open to internships from January 2027',
+  status: 'Open to internships from early 2027',
   focus: ['I build web applications and backend services,', 'and the pipelines and infrastructure behind them.'],
   site: 'https://omiranimsath.com',
   siteLabel: 'omiranimsath.com',
@@ -36,7 +36,7 @@ const me = {
 
 const intro = [
   "I'm a Computer Science undergraduate at SLIIT. I build web applications and backend services, and set up the CI/CD pipelines, containers and cloud infrastructure that deploy them.",
-  "I'm looking for a six-month internship from January 2027.",
+  "I'm looking for a six-month internship from early 2027.",
 ];
 
 // Cloud and pipeline tools, shown in green wherever they appear.
@@ -92,7 +92,7 @@ const education = [
   { label: 'Degree', value: 'BSc (Hons)', sub: 'Computer Science, SLIIT' },
   { label: 'CGPA', value: '3.93', sub: 'out of 4.00', bar: 3.93 / 4, accent: true },
   { label: 'Dean’s List', value: '4 of 4', sub: 'semesters so far', steps: 4 },
-  { label: 'Available', value: 'Jan 2027', sub: 'for a six-month internship', live: true },
+  { label: 'Available', value: 'Early 2027', sub: 'for a six-month internship', live: true },
 ];
 
 // ─── Look: the same tokens as omiranimsath.com (src/styles/global.css) ─────
