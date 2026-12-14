@@ -30,7 +30,7 @@ const me = {
   focus: ['I build web applications and backend services,', 'and the pipelines and infrastructure behind them.'],
   site: 'https://omiranimsath.com',
   siteLabel: 'omiranimsath.com',
-  linkedin: 'https://www.linkedin.com/in/omira-nimsath-a829aa226/',
+  linkedin: 'https://www.linkedin.com/in/omiranimsath',
   email: 'omirakularatne@gmail.com',
 };
 
