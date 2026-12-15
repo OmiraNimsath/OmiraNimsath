@@ -40,7 +40,7 @@ const intro = [
 ];
 
 // Cloud and pipeline tools, shown in green wherever they appear.
-const devops = new Set(['AWS', 'Azure', 'Microsoft Azure', 'Terraform', 'Docker', 'GitHub Actions', 'Git']);
+const devops = new Set(['AWS', 'Azure', 'Microsoft Azure', 'Terraform', 'Docker', 'GitHub Actions', 'Git', 'Kubernetes', 'Prometheus', 'Grafana', 'Prometheus / Grafana']);
 
 // Wide cards come first; the rest sit in pairs below them.
 const projects = [
@@ -55,6 +55,12 @@ const projects = [
     repo: 'https://github.com/swiftcare-org/swiftcare', demo: 'https://youtu.be/Y_9z7qljTBo',
     text: 'A clinic system that takes patients from check-in to prescription, built as microservices on Microsoft Azure. I built the patient queue and its automated tests, and set up its CI pipeline, first cloud deployment and Azure infrastructure in Terraform.',
     tags: ['.NET', 'Kafka', 'Azure', 'Terraform', 'Docker', 'GitHub Actions'],
+  },
+  {
+    id: 'kalaguna', title: 'Kalaguna', kind: 'Solo project', featured: true,
+    repo: 'https://github.com/OmiraNimsath/Kalaguna',
+    text: "A weather API for Sri Lanka's 25 districts, run on Kubernetes through the OpenRiti developer platform. I built it on my own, with SLOs and alerts in Prometheus and Grafana, failure drills, and a deployment to AWS.",
+    tags: ['Kubernetes', 'Prometheus', 'Grafana', 'Terraform', 'AWS'],
   },
   {
     id: 'urbanfresh', title: 'UrbanFresh', kind: 'Full-stack',
