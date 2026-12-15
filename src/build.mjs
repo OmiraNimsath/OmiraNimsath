@@ -57,7 +57,7 @@ const projects = [
     tags: ['.NET', 'Kafka', 'Azure', 'Terraform', 'Docker', 'GitHub Actions'],
   },
   {
-    id: 'kalaguna', title: 'Kalaguna', kind: 'Solo project', featured: true,
+    id: 'kalaguna', title: 'Kalaguna', kind: 'Site reliability', featured: true,
     repo: 'https://github.com/OmiraNimsath/Kalaguna',
     text: "A weather API for Sri Lanka's 25 districts, run on Kubernetes through the OpenRiti developer platform. I built it on my own, with SLOs and alerts in Prometheus and Grafana, failure drills, and a deployment to AWS.",
     tags: ['Kubernetes', 'Prometheus', 'Grafana', 'Terraform', 'AWS'],
