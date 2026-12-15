@@ -91,7 +91,8 @@ const projects = [
 const toolkit = [
   { label: 'Languages', items: ['Java', 'TypeScript', 'C#', 'SQL', 'Python'] },
   { label: 'Frameworks & data', items: ['Spring Boot', 'React', '.NET', 'Node.js', 'MySQL'] },
-  { label: 'Cloud & DevOps', items: ['AWS', 'Microsoft Azure', 'Docker', 'GitHub Actions', 'Terraform', 'Git'] },
+  { label: 'Cloud & DevOps', items: ['AWS', 'Microsoft Azure', 'GitHub Actions', 'Terraform', 'Git'] },
+  { label: 'Containers & monitoring', items: ['Docker', 'Kubernetes', 'Prometheus', 'Grafana'] },
 ];
 
 const education = [
